@@ -18,7 +18,7 @@
     <allow-intent href="sms:*" />
     <allow-intent href="mailto:*" />
     <allow-intent href="geo:*" />
-    <hook src="scripts/cordova-hooks/before_plugin_add.sh" type="before_plugin_add" />
+    <hook src="scripts/cordova-hooks/before_plugin_add.js" type="before_plugin_add" />
     <preference name="permissions" value="none" />
     <preference name="orientation" value="default" />
     <preference name="target-device" value="universal" />
@@ -510,4 +510,5 @@
             </array>
         </config-file>
     </platform>
+    <allow-navigation href="https://0.0.0.0:8100" sessionid="e8a58e25" />
 </widget>
